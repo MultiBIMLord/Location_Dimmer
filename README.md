@@ -12,13 +12,17 @@ On first start the Settings window opens on **Location**: search for your city (
 
 Remove it with `.\uninstall.ps1` (add `-KeepSettings` to keep your settings).
 
+**Prebuilt:** `release/v1.0.0/LocationDimmer.exe` is the v1.0.0 build. It's a single file with no dependencies beyond Windows 10/11, so you can run it from anywhere. `install.ps1` builds from source instead, which works on any Windows PC.
+
+**On another machine:** clone the repo and run `.\install.ps1`. Settings are kept per machine in `%APPDATA%` (monitors differ between PCs), so set your location again on first start.
+
 ## Build
 
 ```powershell
 .\build.ps1          # -> dist\LocationDimmer.exe
 ```
 
-Uses the C# compiler that ships with Windows (.NET Framework 4.8). No SDK or Visual Studio needed.
+Uses the C# compiler that ships with Windows (.NET Framework 4.8). No SDK or Visual Studio needed. Developer notes (C# 5 constraint, test modes, architecture, release steps) are in [CLAUDE.md](CLAUDE.md). History is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Tray
 
